@@ -338,7 +338,7 @@ Potential areas for further development include:
 
 ## 👨‍💻 Developer
 
-Developed as an academic Android application development project, demonstrating practical implementation of:
+Developed as an academic Android application development project as part of my dissertation at university, demonstrating practical implementation of:
 
 - Native Android application development.
 - Kotlin programming.
