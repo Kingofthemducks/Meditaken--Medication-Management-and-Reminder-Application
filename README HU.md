@@ -350,18 +350,19 @@ Az alkalmazás további fejlesztésének lehetséges irányai:
 - **Adatbázis:** Room / SQLite, SQLCipher titkosítással.
 - **Projekt állapota:** Befejezett – A forráskód elérhető ebben a repositoryban.
 
-## 👨‍💻 Fejlesztő
+## 👨‍💻 Fejlesztés
 
-Az alkalmazás egy akadémiai Android-alkalmazásfejlesztési projekt keretében készült, amely az alábbi gyakorlati fejlesztési ismereteket és megvalósításokat mutatja be:
+Egyetemi szakdolgozatom részeként készített Android-alkalmazás, amely az alábbi technológiák és funkciók gyakorlati megvalósítását mutatja be:
 
 - Natív Android-alkalmazásfejlesztés.
-- Kotlin programozás.
-- Deklaratív felhasználói felület fejlesztése Jetpack Compose segítségével.
+- Kotlin programozási nyelv.
+- Deklaratív felhasználói felület fejlesztése Jetpack Compose használatával.
 - Relációs adatbázis-kezelés.
-- AES-256 adatbázis-titkosítás.
+- AES-256 alapú adatbázis-titkosítás.
 - Biometrikus hitelesítés.
-- Háttérben működő ébresztések ütemezése.
-- Helyi értesítések és interaktív emlékeztető-funkcionalitás.
+- Háttérben történő ébresztési és emlékeztetőfeladatok ütemezése.
+- Helyi értesítések és interaktív emlékeztetőfunkciók megvalósítása.
+
 
 ## 📄 Szerzői jogok és felhasználási feltételek
 
